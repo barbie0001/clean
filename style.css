@@ -1,0 +1,247 @@
+/* ===================================================== */
+/* ОСНОВНЫЕ СТИЛИ (ОБЯЗАТЕЛЬНО, НЕ УДАЛЯТЬ) */
+/* ===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: #ffffff;
+}
+
+.header {
+    background: #1a2a3a;
+    color: #ffffff;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 2px solid #0a1a2a;
+}
+
+.header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.header p {
+    font-size: 16px;
+    margin-top: 8px;
+    opacity: 0.9;
+}
+
+.content {
+    padding: 40px;
+}
+
+/* ===================================================== */
+/* ФОРМЫ И КНОПКИ (ОБЯЗАТЕЛЬНО, НЕ УДАЛЯТЬ) */
+/* ===================================================== */
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #cccccc;
+    background: #ffffff;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+}
+
+button, .btn {
+    background: #1a2a3a;
+    color: #ffffff;
+    padding: 12px 30px;
+    border: 1px solid #0a1a2a;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}
+
+button:hover, .btn:hover {
+    background: #0a1a2a;
+}
+
+/* ===================================================== */
+/* НАВИГАЦИЯ (ОБЯЗАТЕЛЬНО, НЕ УДАЛЯТЬ) */
+/* ===================================================== */
+
+.nav {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 15px;
+}
+
+.nav a {
+    padding: 10px 25px;
+    background: #f5f5f5;
+    color: #1a2a3a;
+    text-decoration: none;
+    border: 1px solid #dddddd;
+}
+
+.nav a:hover {
+    background: #e8e8e8;
+    border-color: #1a2a3a;
+}
+
+/* ===================================================== */
+/* КАРТОЧКИ ЗАЯВОК (ОБЯЗАТЕЛЬНО, НЕ УДАЛЯТЬ) */
+/* ===================================================== */
+
+.card {
+    background: #fafafa;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #e0e0e0;
+    border-left: 5px solid #1a2a3a;
+    line-height: 1.6;
+}
+
+.new { border-left-color: #e67e22; }
+.work { border-left-color: #2980b9; }
+.done { border-left-color: #27ae60; }
+.cancel { border-left-color: #c0392b; }
+
+/* ===================================================== */
+/* СООБЩЕНИЯ (ОБЯЗАТЕЛЬНО, НЕ УДАЛЯТЬ) */
+/* ===================================================== */
+
+.msg {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid;
+}
+.err {
+    background: #fdeaea;
+    color: #c0392b;
+    border-color: #e74c3c;
+}
+.ok {
+    background: #eafaf1;
+    color: #27ae60;
+    border-color: #2ecc71;
+}
+
+/* ===================================================== */
+/* СЛАЙДЕР (ОБЯЗАТЕЛЬНО, НЕ УДАЛЯТЬ) */
+/* ===================================================== */
+
+.slider-container {
+    position: relative;
+    margin-bottom: 40px;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+}
+
+.slider-track {
+    display: flex;
+}
+
+.slide {
+    min-width: 100%;
+    height: 400px;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: #ffffff;
+    border: none;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.slider-btn:hover {
+    background: rgba(0,0,0,0.8);
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+
+/* ===================================================== */
+/* СЕТКА (ОБЯЗАТЕЛЬНО, НЕ УДАЛЯТЬ) */
+/* ===================================================== */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.hide { display: none; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+hr { margin: 25px 0; border: none; border-top: 1px solid #e0e0e0; }
+
+/* ===================================================== */
+/* НЕ ОБЯЗАТЕЛЬНО (МОЖНО УДАЛИТЬ) - УКРАШЕНИЕ ГЛАВНОЙ */
+/* ===================================================== */
+
+.info-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.info-card {
+    text-align: center;
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+    background: #fafafa;
+}
+
+.info-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #1a2a3a;
+}
+
+.info-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #444444;
+}
+
+.info-card .icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+    padding: 20px;
+    background: #f5f5f5;
+    border: 1px solid #e0e0e0;
+}
+
+.features span {
+    font-size: 16px;
+    color: #1a2a3a;
+}
